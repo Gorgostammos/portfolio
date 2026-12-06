@@ -7,7 +7,7 @@ const project = [
       "jeg hadde ansvar for struktur, design, innhold og publisering. " +
       "nettsiden er et shopping system for bedrifter som ønsker å handle produkter fra GYK, " +
       "med funksjoner som produktkatalog, handlekurv og betalingsløsning.",
-    img: "/gyk.png",
+    img: "/gyk.webp",
     technologies: ["REACT", "CSS", "Supabase"],
   },
   {
@@ -19,7 +19,7 @@ const project = [
       "publisering. Nettsiden presenterer artister og arrangementer på " +
       "en oversiktlig måte, med egne undersider for hver artist og et " +
       "responsivt design tilpasset ulike enheter.",
-    img: "/PRA.png",
+    img: "/PRA.webp",
     technologies: ["REACT", "JAVASCRIPT", "CSS"],
 
     link: "https://www.promotionra.no/",
@@ -33,7 +33,7 @@ const project = [
       "utviklet ved hjelp av React for frontend og Python for backend. " +
       "Plattformen tilbyr interaktive matteoppgaver og ressurser for " +
       "elever på ulike nivåer.",
-    img: "/matte-ving-preview.png",
+    img: "/matte-ving-preview.webp",
     technologies: ["REACT", "JAVASCRIPT", "CSS", "PYTHON"],
     link: "https://matte-ving.vercel.app/",
   },
@@ -45,7 +45,7 @@ const project = [
       "prosjekt, der teamet og jeg utviklet ved hjelp av Kotlin. Appen er designet " +
       "for å hjelpe brukere med å finne og bli med i sosiale klubber og aktiviteter " +
       "i deres område.",
-    img: "/soclub.png",
+    img: "/soclub.webp",
     technologies: ["KOTLIN", "C#"],
   },
 
@@ -56,7 +56,7 @@ const project = [
       "Den lar brukere legge til, redigere og slette hendelser på en " +
       "brukervennlig måte. Applikasjonen er designet for å være responsiv " +
       "og enkel å bruke på både desktop og mobile enheter.",
-    img: "/calender.png",
+    img: "/calender.webp",
     technologies: ["REACT", "JAVASCRIPT", "CSS"],
     link: "https://calender-app-mu.vercel.app/",
   },
@@ -68,7 +68,7 @@ const project = [
       "en nettside ved hjelp av HTML og CSS. Nettsiden presenterer informasjon " +
       "om et valgt tema på en strukturert og visuelt tiltalende måte, og er designet " +
       "for å være brukervennlig og responsiv på ulike enheter",
-    img: "/webeksamen.png",
+    img: "/webeksamen.webp",
     technologies: ["HTML", "CSS"],
     link: "https://nettsiden.vercel.app/",
   },
