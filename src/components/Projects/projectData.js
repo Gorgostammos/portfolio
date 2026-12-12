@@ -1,7 +1,9 @@
 const project = [
   {
-    title: "Gyk",
+    title: "Glomma Yrkesklær",
+    shortTitle:"GYK" ,
     Featured: true,
+    category: "B2B-nettbutikk",
     description:
       "Dette er B2B shopping system utvikler for pra/gyk som jeg har utviklet selv i react, " +
       "jeg hadde ansvar for struktur, design, innhold og publisering. " +
@@ -11,8 +13,10 @@ const project = [
     technologies: ["REACT", "CSS", "Supabase"],
   },
   {
-    title: "Pra",
+    title: "Promotion RA",
+    shortTitle:"PRA",
     Featured: true,
+    category: "Artister og arrangementer",
     description:
       "Dette er den nye nettsiden til Promotion RA, som jeg utviklet i React. " +
       "Jeg hadde ansvar for struktur, design, innhold og " +
@@ -27,7 +31,9 @@ const project = [
 
   {
     title: "Matte-ving",
+    shortTitle:"Matte-ving",
     Featured: true,
+    category: "Læringsplattform",
     description:
       "Dette er en matte læringsplattform kalt 'Matte-ving' som jeg har " +
       "utviklet ved hjelp av React for frontend og Python for backend. " +
